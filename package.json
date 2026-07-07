@@ -1,0 +1,39 @@
+{
+  "name": "opencode-wechat-article-search",
+  "version": "0.1.0",
+  "description": "Search WeChat public account articles by keyword via Sogou WeChat Search. Registers a `wechat_article_search` custom tool for opencode.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "wechat",
+    "weixin",
+    "sogou",
+    "search",
+    "公众号",
+    "微信文章"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  },
+  "peerDependenciesMeta": {
+    "@opencode-ai/plugin": {
+      "optional": true
+    }
+  }
+}
